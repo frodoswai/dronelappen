@@ -1,8 +1,8 @@
 ---
-title: Drone under 250 gram: trenger du dronelappen?
-description: Under 250 gram slipper du eksamen i dag, men ikke alt. Her er hva som gjelder for lette droner, når kameraet endrer regnestykket, og hva 100-gramsforslaget betyr.
+title: Drone under 250 gram: reglene med og uten kamera
+description: Under 250 gram slipper du eksamen og forsikring, men med kamera må du registrere deg (230 kr i året) og merke dronen. Her er alle reglene for lette droner.
 date: 2026-09-08
-updated: 2026-10-31
+updated: 2026-11-29
 image: assets/drone-under-250-gram.png
 imageAlt: Drone under 250 gram og dronelappen – DroneLappen-bloggen
 ---
@@ -19,6 +19,19 @@ DJI Mini-serien og de andre lettdronene selges nærmest på én setning: «under
 | 250 g eller mer | Ja, A1/A3 | Ja |
 
 Så: en DJI Mini med kamera krever ingen dronelapp, men du må registrere deg som operatør på flydrone.no og merke dronen med operatørnummeret ditt.
+
+## Regler for drone under 250 gram med kamera
+
+Kameraet er det som utløser registreringsplikten. Har lettdronen kamera, gjelder dette ifølge Luftfartstilsynet:
+
+- **Registrering:** du må registrere deg som operatør på flydrone.no. Det koster 230 kr i året (gebyrforskriften for 2026).
+- **Merking:** operatørnummeret skal stå synlig på dronen.
+- **Eksamen:** ikke påkrevd. A1/A3-kurset er gratis og anbefalt.
+- **Forsikring:** ikke påkrevd for droner under 250 gram i åpen kategori.
+- **Flyging:** maks 120 meter over bakken, alltid synskontakt, og aldri over folkemengder. Du kan fly over enkeltpersoner, men bør unngå det.
+- **Personvern:** du er ansvarlig for det du filmer. Bilder der folk kan kjennes igjen, kan som hovedregel ikke publiseres uten samtykke (åndsverkloven § 104).
+
+Uten kamera, og for CE-merkede leketøysdroner, faller registreringen bort. Flyreglene gjelder likevel.
 
 ## Reglene gjelder fortsatt
 
@@ -50,6 +63,10 @@ Høringen er åpen for alle. Send innspill til Luftfartstilsynet på postmottak@
 Reglene over er nettopp den typen spørsmål droneeksamen stiller. [Øv gratis på alle A1/A3-spørsmålene](/droneeksamen-oving/), så vet du hvor du står den dagen du vil oppgradere.
 
 ## Ofte stilte spørsmål
+
+### Hvilke regler gjelder for drone under 250 gram med kamera?
+
+Du må registrere deg som operatør på flydrone.no (230 kr i året) og merke dronen med operatørnummeret. Du trenger ikke eksamen eller forsikring, men må holde deg under 120 meter, ha synskontakt og aldri fly over folkemengder.
 
 ### Må jeg registrere en drone under 250 gram?
 

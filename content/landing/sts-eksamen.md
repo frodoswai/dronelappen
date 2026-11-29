@@ -1,7 +1,7 @@
 ---
-title: STS-eksamen: øv til påbygget fra A2 til STS | DroneLappen
-description: Øv til STS-eksamen på trafikkstasjonen. Over 90 norske øvingsspørsmål til «Utvidelse av A2 til STS», med forklaring på hvert svar. Se tre eksempler.
-h1: STS-eksamen: øv til påbygget fra A2 til STS
+title: STS-eksamen for drone: øv til påbygget fra A2 | DroneLappen
+description: STS-eksamen for drone: 30 spørsmål, 23 riktige, 650 kr i gebyr. Over 90 norske øvingsspørsmål til påbygget fra A2 til STS, med forklaring. Se tre eksempler.
+h1: STS-eksamen for drone: øv til påbygget fra A2
 slug: sts-eksamen
 ---
 
@@ -22,6 +22,7 @@ slug: sts-eksamen
 <li><strong>Uten A2:</strong> hele STS-prøven, «Drone standard scenario» (kode DRONESTS). 40 spørsmål, minst 30 riktige.</li>
 <li><strong>Hvor:</strong> trafikkstasjon (Statens vegvesen), akkurat som A2-eksamen.</li>
 <li><strong>Tid:</strong> 60 minutter, ifølge Luftfartstilsynet (skriftlig svar til Droneavisa 4.11.2026). Den fulle STS-prøven har 80 minutter.</li>
+<li><strong>Gebyr:</strong> 650 kr for påbygget fra A2, 1 390 kr for hele STS-prøven (Luftfartstilsynets gebyrforskrift 2026, betales ved oppmøte).</li>
 <li><strong>I tillegg:</strong> praktisk opplæring for scenarioet du skal fly (STS-01 eller STS-02).</li>
 <li><strong>Gyldighet:</strong> kompetansebeviset gjelder i 5 år.</li>
 </ul>

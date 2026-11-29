@@ -2,11 +2,14 @@
 title: A2-kurs: trenger du det, og hva koster det?
 description: Du trenger ikke kurs for å ta A2. Her er hva prøven koster, hva et kommersielt A2-kurs koster, og når det kan lønne seg å betale for et.
 date: 2026-10-18
+updated: 2026-11-29
 image: assets/a2-kurs.png
 imageAlt: A2-kurs for drone, behov og pris – DroneLappen-bloggen
 ---
 
 Kort svar: nei, du trenger ikke kurs for å ta A2. Det eneste kravet før prøven er at du har bestått A1/A3. Selve prøven koster 970 kr per forsøk på trafikkstasjonen. Et kommersielt A2-kurs ligger på rundt 2 200 kr, mens flydrone.no har et gratis A2-kurs på nett.
+
+> **Hva er A2?** A2 er kompetansebeviset som lar deg fly en C2-merket drone (under 4 kg) nærmere folk enn A1/A3 tillater: minst 30 meter horisontalt fra uinvolverte personer, eller 5 meter i saktemodus (maks 3 m/s). Du må ha bestått A1/A3 først, prøven tas på trafikkstasjonen, og beviset gjelder i 5 år. Se [forskjellen på A2 og A1/A3](/blogg/a2-vs-a1-a3/).
 
 ## Hva A2 krever
 
@@ -20,7 +23,7 @@ Ingen av stegene krever at du har gått på kurs. Egentreningen gjør du selv, o
 
 Før du bruker penger på noe, sjekk om A2 i det hele tatt er relevant for deg. A2 gjelder bare droner med C2-merke. Med A2 kan du fly en C2-drone minst 30 meter fra uinvolverte, eller 5 meter når dronen er i saktemodus (også kalt lavhastighetsmodus). Har du ikke en C2-drone, gir A2 deg lite i praksis. Les mer om [hva A2 omfatter](/dronesertifikat-a2/).
 
-## Hva det koster
+## A2-pris: hva det koster
 
 | | Pris | Påkrevd? |
 | --- | --- | --- |

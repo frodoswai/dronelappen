@@ -1,8 +1,8 @@
 ---
-title: A2 vs A1/A3 – hvilken dronelapp trenger du?
-description: A1/A3 er gratis og tas på nett, A2 koster 970 kr på trafikkstasjon. Her er forskjellen på de to dronelappene, og hvordan du finner ut hvilken du trenger.
+title: A2 vs A3 (og A1): forskjellen i én tabell
+description: A3 er gratis på nett og lar deg fly langt fra folk. A2 tas på trafikkstasjon og lar deg fly nærmere folk med C2-drone. Se hvilken du trenger.
 date: 2026-06-16
-updated: 2026-11-14
+updated: 2026-11-29
 image: assets/a2-vs-a1-a3.png
 imageAlt: A2 vs A1/A3 – hvilken dronelapp trenger du? DroneLappen-bloggen
 ---

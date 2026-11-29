@@ -2,12 +2,14 @@
 title: Tallene du må kunne til droneeksamen
 description: 120 meter, 30 meter, 150 meter, 250 gram, 5 kilometer. Droneeksamen er full av tall, og de ligner på hverandre. Her er alle samlet, med huskeregler.
 date: 2026-09-04
-updated: 2026-11-14
+updated: 2026-11-29
 image: assets/tallene-du-ma-kunne-droneeksamen.png
 imageAlt: Tallene du må kunne til droneeksamen – DroneLappen-bloggen
 ---
 
 Tallspørsmålene er der marginene forsvinner på droneeksamen. Ikke fordi tallene er vanskelige, men fordi de ligner på hverandre og eksamen elsker å teste om du blander dem. Her er alle samlet på ett sted.
+
+> **Hvor høyt kan man fly i åpen kategori?** Maks 120 meter, målt fra nærmeste punkt på bakken. Eneste unntak: flyr du innenfor 50 meter fra et kunstig hinder høyere enn 105 meter, kan du gå inntil 15 meter over hinderet hvis den som har ansvar for hinderet ber om det.
 
 ## Høyde og avstand
 
@@ -49,9 +51,9 @@ Merk formuleringen på 120-metersregelen: det er høyden over terrenget rett und
 
 ## Ofte stilte spørsmål
 
-### Hvor høyt kan jeg fly drone i Norge?
+### Hvor høyt kan man fly innenfor rammene til åpen kategori?
 
-I åpen kategori er grensen 120 meter, målt fra nærmeste punkt på bakken.
+Maks 120 meter, målt fra nærmeste punkt på bakken. Unntaket er når du flyr innenfor 50 meter fra et kunstig hinder høyere enn 105 meter: da kan du fly inntil 15 meter over hinderet hvis den som har ansvar for hinderet ber om det (UAS.OPEN.010).
 
 ### Hvor nær en flyplass kan jeg fly drone?
 

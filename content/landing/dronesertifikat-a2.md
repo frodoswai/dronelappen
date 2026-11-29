@@ -1,11 +1,11 @@
 ---
-title: Drone sertifikat A2: slik består du A2-eksamen | DroneLappen
-description: Alt om A2 drone sertifikat: hva A2-eksamen koster (970 kr), hva den krever, og hvordan du øver deg til å bestå med DroneLappen.
-h1: Drone sertifikat A2: slik består du eksamen
+title: Dronesertifikat A2 (dronebevis): slik består du | DroneLappen
+description: Dronesertifikat A2, også kalt A2-sertifikat eller dronebevis: hva eksamen koster (970 kr), hva den krever, og hvordan du øver deg til å bestå.
+h1: Dronesertifikat A2: slik får du A2-sertifikatet
 slug: dronesertifikat-a2
 ---
 
-<p class="lede">A2-sertifikatet lar deg fly tyngre droner nærmere uinvolverte personer enn i A1/A3. Du tar A2-eksamen på en trafikkstasjon, den koster 970 kr, og med minst 75 % riktig får du et kompetansebevis som gjelder i hele EØS. DroneLappen forbereder deg med {{ANTALL}} norske øvingsspørsmål og full prøveeksamen.</p>
+<p class="lede">A2-sertifikatet (A2-dronebeviset) lar deg fly tyngre droner nærmere uinvolverte personer enn i A1/A3. Du tar A2-eksamen på en trafikkstasjon, den koster 970 kr, og med minst 75 % riktig får du et kompetansebevis som gjelder i hele EØS. DroneLappen forbereder deg med {{ANTALL}} norske øvingsspørsmål og full prøveeksamen.</p>
 
 <div class="cta-topp">
 @@NIVA:<a class="btn" href="/?kjop=1">Full tilgang {{PRIS_HTML}} kr →</a>||<a class="btn" href="/?kjop=1&amp;plan=a2">A2 {{PRIS_HTML}} kr →</a>@@
