@@ -59,7 +59,7 @@ export default function Footer() {
           flydrone.no
         </a>
         <span className="text-[#B8C4CF]">·</span>
-        <a href="https://luftfartstilsynet.no/droner/" target="_blank" rel="noopener" className="text-da-text-muted hover:text-da-navy transition-colors">
+        <a href="https://www.luftfartstilsynet.no/droner/" target="_blank" rel="noopener" className="text-da-text-muted hover:text-da-navy transition-colors">
           Luftfartstilsynet
         </a>
         <span className="text-[#B8C4CF]">·</span>
