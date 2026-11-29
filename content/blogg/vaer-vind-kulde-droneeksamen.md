@@ -1,5 +1,5 @@
 ---
-title: Vær, vind og kulde på droneeksamen: dette må du kunne
+title: Vær, vind og kulde på droneeksamen
 description: Meteorologi er et eget tema på A2-eksamen. Her er det du må kunne om vind, turbulens, kulde, batteri og ising, forklart for norske forhold.
 date: 2026-11-04
 image: assets/vaer-vind-kulde-droneeksamen.png

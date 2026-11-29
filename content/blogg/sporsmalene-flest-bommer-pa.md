@@ -6,7 +6,7 @@ image: assets/sporsmalene-flest-bommer-pa.png
 imageAlt: De 10 spørsmålene flest bommer på – DroneLappen-bloggen
 ---
 
-Vi har tidligere skrevet om [de vanligste feilene på droneeksamen](/blogg/vanligste-feil-droneeksamen/). Den gangen bygde vi på pensum og egen erfaring. Nå har vi tall.
+Vi har tidligere skrevet om [de vanligste feilene på droneeksamen](/blogg/vanligste-feil-droneeksamen/). Den gangen bygde vi på pensum og egen erfaring. Nå har vi tall. Vil du se hele temaer i stedet for enkeltspørsmål, har vi også [talt opp temaene flest bommer på](/blogg/temaene-flest-bommer-pa/).
 
 Per 14. november 2026 har brukerne svart 48 054 ganger på spørsmål i DroneLappen. I snitt er 16 prosent av svarene feil. På spørsmålene under er det mellom 39 og 51 prosent. Kan du disse ti, ligger du foran de fleste.
 

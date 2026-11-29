@@ -1,6 +1,6 @@
 ---
 title: Droneeksamen øving: øv til A1/A3, A2 og STS | DroneLappen
-description: Øv til droneeksamen med {{ANTALL}} norske spørsmål, prøveeksamen med ekte tidsfrist og feilgjennomgang. A1/A3 er gratis i sin helhet, og du kan teste 25 A2-spørsmål gratis, uten innlogging.
+description: Øv til droneeksamen med {{ANTALL}} norske spørsmål og prøveeksamen med ekte tidsfrist. Hele A1/A3 er gratis, og 25 A2-spørsmål er gratis uten innlogging.
 h1: Øv til droneeksamen
 slug: droneeksamen-oving
 ---

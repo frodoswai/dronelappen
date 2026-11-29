@@ -285,7 +285,11 @@ function page({ title, description, canonical, h1, bodyHtml, jsonld, slug }) {
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="nb_NO">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://dronelappen.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://dronelappen.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 ${FONTS}
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>

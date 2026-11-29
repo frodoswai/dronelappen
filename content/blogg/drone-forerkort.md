@@ -28,7 +28,7 @@ Hvilken du trenger avhenger av dronen og hvor du skal fly. Ta [A2 mot A1/A3-samm
 
 ## Det førerkortet ikke har: årsgebyr
 
-I tillegg til beviset må du registrere deg som droneoperatør for 230 kr i året på flydrone.no, og merke dronen med operatørnummeret. Full prisoversikt finner du i [hva dronesertifikatet koster](/blogg/hva-koster-dronesertifikat/).
+I tillegg til beviset må du registrere deg som droneoperatør for 230 kr i året på flydrone.no, og merke dronen med operatørnummeret. Full prisoversikt finner du i [hva dronesertifikatet koster](/blogg/hva-koster-dronesertifikat/), og om du trenger kurs før A2, står i [A2-kurs: trenger du det?](/blogg/a2-kurs/). Skal dronen under juletreet, har vi en egen [sjekkliste for drone i julegave](/blogg/drone-i-julegave/).
 
 ## Gyldighet og fornyelse
 

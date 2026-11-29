@@ -18,7 +18,7 @@ DJI Mini-serien og de andre lettdronene selges nærmest på én setning: «under
 | Under 250 g, CE-merket leketøy | Nei | Nei |
 | 250 g eller mer | Ja, A1/A3 | Ja |
 
-Så: en DJI Mini med kamera krever ingen dronelapp, men du må registrere deg som operatør på flydrone.no og merke dronen med operatørnummeret ditt.
+Så: en DJI Mini med kamera krever ingen dronelapp, men du må registrere deg som operatør på flydrone.no og merke dronen med operatørnummeret ditt. Er dronen en julegave, står alt som må ordnes før første tur i [sjekklista for drone i julegave](/blogg/drone-i-julegave/).
 
 ## Regler for drone under 250 gram med kamera
 

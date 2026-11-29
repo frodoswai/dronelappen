@@ -20,7 +20,7 @@ Det korteste svaret: A2-eksamen – [den folk kaller drone-førerkortet](/blogg/
 | Sted | Trafikkstasjon, Statens vegvesen |
 | Pris | 970 kr per forsøk |
 
-Selve dagen på trafikkstasjonen er beskrevet i [slik foregår A2-eksamen](/blogg/a2-eksamen-trafikkstasjonen/). To minutter per spørsmål høres mye ut, og de fleste blir ferdige lenge før tiden. Fellen er ikke klokka, det er marginene: fire-fem slurvefeil på tallspørsmål er nesten nok til å stryke alene. Vi har samlet [de vanligste feilene folk gjør på eksamen](/blogg/vanligste-feil-droneeksamen/).
+Selve dagen på trafikkstasjonen er beskrevet i [slik foregår A2-eksamen](/blogg/a2-eksamen-trafikkstasjonen/). To minutter per spørsmål høres mye ut, og de fleste blir ferdige lenge før tiden. Fellen er ikke klokka, det er marginene: fire-fem slurvefeil på tallspørsmål er nesten nok til å stryke alene. Vi har samlet [de vanligste feilene folk gjør på eksamen](/blogg/vanligste-feil-droneeksamen/), og strøk du, står det i [guiden om å ta A2 på nytt](/blogg/a2-eksamen-strok/) hva som skjer videre.
 
 ## Hva med A1/A3?
 

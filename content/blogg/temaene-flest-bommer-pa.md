@@ -1,6 +1,6 @@
 ---
-title: Temaene flest bommer på i droneeksamen: tall fra 19 000 svar
-description: Hvilke temaer er vanskeligst på A2- og A1/A3-eksamen? Vi har talt førstesvarene i DroneLappen. Regelverk og flyteori topper A2, meteorologi er overraskende lett.
+title: Temaene flest bommer på i droneeksamen
+description: Hvilke temaer er vanskeligst på A2- og A1/A3-eksamen? Vi har talt 19 000 førstesvar i DroneLappen: regelverk og flyteori topper A2.
 date: 2026-11-21
 image: assets/temaene-flest-bommer-pa.png
 imageAlt: Temaene flest bommer på i droneeksamen – DroneLappen-bloggen

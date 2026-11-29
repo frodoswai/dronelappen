@@ -163,6 +163,7 @@ const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Lora:ital@1&display=swap" rel="stylesheet">`
 
 function page({ title, description, canonical, ogType, jsonld, bodyHtml, ogImage, campaign }) {
+  ogImage = ogImage || `${SITE}/og-image.png` // Ahrefs 29.11: /blogg/ manglet og:image
   return `<!doctype html>
 <html lang="nb">
 <head>
@@ -326,7 +327,7 @@ writeFileSync(
   join(OUT, 'index.html'),
   page({
     title: 'Blogg – DroneLappen',
-    description: 'Guider og tips til droneeksamen i Norge: A1/A3, A2, regelverk og eksamensforberedelse.',
+    description: 'Guider til droneeksamen i Norge: A1/A3, A2 og STS, droneregler, hva dronesertifikatet koster og hvordan du øver deg til å bestå.',
     canonical: `${SITE}/blogg/`,
     ogType: 'website',
     jsonld: {

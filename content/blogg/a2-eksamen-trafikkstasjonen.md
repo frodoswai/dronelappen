@@ -1,5 +1,5 @@
 ---
-title: Drone A2-eksamen hos Statens vegvesen: slik foregår den
+title: Drone A2-eksamen: slik foregår den
 description: Drone A2-eksamen tas hos Statens vegvesen: booking, legitimasjon, 30 spørsmål på skjerm og svar med en gang. Hele løpet på trafikkstasjonen, steg for steg.
 date: 2026-09-01
 updated: 2026-10-16
@@ -28,7 +28,7 @@ Resultatet får du med en gang. Etter bestått prøve gjør du praktisk egentren
 
 ## Hvis du stryker
 
-Da er det nye 970 kr og ny booking. Hvert forsøk koster fullt. De som stryker, gjør det som regel på bredden i pensum og på tallspørsmålene, ikke på de åpenbare reglene. Se [de 7 vanligste feilene](/blogg/vanligste-feil-droneeksamen/) før du booker.
+Da er det nye 970 kr og ny booking ([slik tar du A2 på nytt](/blogg/a2-eksamen-strok/)). Hvert forsøk koster fullt. De som stryker, gjør det som regel på bredden i pensum og på tallspørsmålene, ikke på de åpenbare reglene. Se [de 7 vanligste feilene](/blogg/vanligste-feil-droneeksamen/) før du booker.
 
 ## Den beste forsikringen: øv i samme format
 

@@ -47,13 +47,13 @@ Skal du ta A2? Se hvordan du [forbereder deg og består A2-eksamen](/dronesertif
 - **Bare A1/A3:** 230 kr (operatørgebyret – selve eksamen er gratis)
 - **A1/A3 + A2:** 1 200 kr første år (230 kr gebyr + 970 kr A2-eksamen)
 
-A2-eksamen bestilles hos Statens vegvesen, og populære trafikkstasjoner fylles fort opp – book i god tid. Se [hvordan A2-eksamen foregår på trafikkstasjonen](/blogg/a2-eksamen-trafikkstasjonen/), steg for steg. Hele løpet fra registrering til bestått prøve er beskrevet i [Droneavisas komplette guide til droneeksamen](https://droneavisa.no/droneeksamen-norge-guide-a1-a3-a2/).
+A2-eksamen bestilles hos Statens vegvesen, og populære trafikkstasjoner fylles fort opp – book i god tid. Se [hvordan A2-eksamen foregår på trafikkstasjonen](/blogg/a2-eksamen-trafikkstasjonen/), steg for steg. Du trenger ikke betalt kurs først, se [A2-kurs: trenger du det?](/blogg/a2-kurs/). Hele løpet fra registrering til bestått prøve er beskrevet i [Droneavisas komplette guide til droneeksamen](https://droneavisa.no/droneeksamen-norge-guide-a1-a3-a2/).
 
 ## Tommelfingerregel
 
 Er du i tvil, still deg selv to spørsmål: Har dronen min klassemerket C2? Og kommer jeg til å fly nær folk? Svarer du ja på begge, trenger du A2. Svarer du nei på minst ett, holder A1/A3 – og den er gratis, så start der.
 
-Begge eksamenene dekker bredere pensum enn folk venter: regelverk, meteorologi, flyteori og menneskelige faktorer. Les også [de 7 vanligste feilene på droneeksamen](/blogg/vanligste-feil-droneeksamen/) før du setter i gang.
+Begge eksamenene dekker bredere pensum enn folk venter: regelverk, meteorologi, flyteori og menneskelige faktorer. Les også [de 7 vanligste feilene på droneeksamen](/blogg/vanligste-feil-droneeksamen/) og [temaene flest bommer på](/blogg/temaene-flest-bommer-pa/) før du setter i gang.
 
 ## Ofte stilte spørsmål
 
