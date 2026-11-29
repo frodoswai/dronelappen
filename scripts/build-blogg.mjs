@@ -222,11 +222,16 @@ ${bodyHtml}
 </html>`
 }
 
+// Nivåbyttet 1.12.2026 (Frode 29.11): knappen sier «A2 349 kr». Fra byttet må
+// lenken ha &plan=a2, ellers starter ikke kjøpet (Home.jsx). Speiler
+// STS_TIER_AT i build-landing.mjs; nivåbytte-scriptets tomme commit bygger på nytt.
+const TIERS_BYGG = Date.now() >= Date.parse('2026-12-01T00:00:00+01:00')
+
 const ctaBox = (campaign) => `<div class="cta-box">
 <h2>Øv gratis til droneeksamen</h2>
 <p>${ANTALL.total} norske spørsmål for A1/A3, A2 og STS, og hele A1/A3 er gratis. Eksamensmodus med ekte tidsfrist og bestå-grense. Ingen innlogging, ingen reklame.</p>
 <a class="btn" href="${appLink('/', campaign, 'cta_bunn')}">Start øvingen →</a>
-<a class="btn secondary" href="${appLink('/?kjop=1', campaign, 'cta_kjop')}">Full tilgang ${PRIS} kr →</a>
+<a class="btn secondary" href="${appLink(TIERS_BYGG ? '/?kjop=1&plan=a2' : '/?kjop=1', campaign, 'cta_kjop')}">A2 ${PRIS} kr →</a>
 </div>`
 
 // ── Bygg ──────────────────────────────────────────────────────────
