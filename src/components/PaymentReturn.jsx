@@ -3,23 +3,21 @@ import { useAuth } from '../contexts/AuthContext'
 import { paidPlanPrice } from '../lib/pricing'
 import { CONV_KJOP, googleKonvertering } from '../lib/conversions'
 import { logFunnel, PAYMENT_RETURN, CHECKOUT_CANCEL_RETURN } from '../lib/funnel'
-import CheckoutRemindDialog from './CheckoutRemindDialog'
 
 /**
  * Handles the redirect back from Stripe Checkout.
  *   ?betalt=ok      → confirm + poll refreshTier (webhook may lag a few seconds)
- *   ?betalt=avbrutt → subtle "cancelled" notice + (16.10.2026) spørsmål om
- *                      én påminnelse på e-post, for alle som ikke alt har betalt
+ *   ?betalt=avbrutt → subtle "cancelled" notice (påminnelses-dialogen fra
+ *                      16.10.2026 ble fjernet 2.12.2026: 8 returer, 0 ja)
  * Cleans the query param from the URL once handled.
  */
 export default function PaymentReturn() {
-  const { refreshAccess, user, tier } = useAuth()
+  const { refreshAccess, user } = useAuth()
   const [status, setStatus] = useState(null) // 'ok' | 'pending' | 'avbrutt' | null
   // Nivået kunden kjøpte (?plan= fra create-checkout, fra 1.12.2026). Bare
   // til visning og riktig beløp i målingen. Mangler før byttet: da er det
   // det ene kjøpet med alt.
   const [plan, setPlan] = useState(null)
-  const [askRemind, setAskRemind] = useState(false)
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
@@ -50,13 +48,9 @@ export default function PaymentReturn() {
     let cancelled = false
     async function handle() {
       if (betalt === 'avbrutt') {
-        // Kunden kom tilbake fra Stripe uten å betale. Tell det, og spør om
-        // én påminnelse (CheckoutRemindDialog). Betalte kunder spørres ikke.
+        // Kunden kom tilbake fra Stripe uten å betale. Tell det.
         logFunnel(CHECKOUT_CANCEL_RETURN)
-        if (!cancelled) {
-          setStatus('avbrutt')
-          setAskRemind(true)
-        }
+        if (!cancelled) setStatus('avbrutt')
         return
       }
       if (betalt !== 'ok') return
@@ -120,17 +114,9 @@ export default function PaymentReturn() {
 
   if (status === 'avbrutt') {
     return (
-      <>
-        <Banner tone="muted" onDismiss={dismiss}>
-          Betalingen ble avbrutt. Du kan pr&oslash;ve igjen n&aring;r du vil.
-        </Banner>
-        {askRemind && tier !== 'paid' && (
-          <CheckoutRemindDialog
-            defaultEmail={user?.email || ''}
-            onClose={() => setAskRemind(false)}
-          />
-        )}
-      </>
+      <Banner tone="muted" onDismiss={dismiss}>
+        Betalingen ble avbrutt. Du kan pr&oslash;ve igjen n&aring;r du vil.
+      </Banner>
     )
   }
 

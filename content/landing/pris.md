@@ -1,6 +1,6 @@
 ---
 title: Hva koster DroneLappen? Engangsbeløp, ingen abonnement
-description: @@NIVA:Full tilgang til {{ANTALL}} øvingsspørsmål i 12 måneder for et engangsbeløp.||A2 for 349 kr eller A2 + STS for 449 kr, engangsbeløp for 12 måneder.@@ Ingen abonnement, ingen automatisk trekk. A1/A3 er gratis, og du kan prøve 25 A2-spørsmål gratis uten innlogging.
+description: @@NIVA:Full tilgang til {{ANTALL}} øvingsspørsmål i 12 måneder for et engangsbeløp.||A2 for 349 kr eller A2 + STS for 449 kr, engangsbeløp for 12 måneder.@@ Ingen abonnement. A1/A3 er gratis, og du kan prøve 25 A2-spørsmål uten innlogging.
 h1: Hva koster DroneLappen?
 slug: pris
 ---

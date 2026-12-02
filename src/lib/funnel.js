@@ -66,8 +66,8 @@ export const PAYMENT_RETURN = 'payment_return'
 // migrasjon 026. Vurderes 1.11.2026: hvor mange kommer tilbake uten å betale,
 // og hvor mange av dem vil ha påminnelsen.
 export const CHECKOUT_CANCEL_RETURN = 'checkout_cancel_return'
-export const CHECKOUT_REMIND_YES = 'checkout_remind_yes'
-export const CHECKOUT_REMIND_NO = 'checkout_remind_no'
+// checkout_remind_yes/no finnes bare som historiske rader: dialogen ble
+// fjernet 2.12.2026 (8 returer siden 16.10, 0 ja).
 
 // Hvor lenge en kaller maks skal vente før den navigerer bort. En tapt
 // logglinje er billigere enn et tapt kjøp, så taket er lavt med vilje.

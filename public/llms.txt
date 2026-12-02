@@ -7,7 +7,7 @@ DroneLappen drives av Frode Friestad, droneflyger med A1/A3 og A2 og redaktør i
 ## Fakta
 
 - A1/A3-delen er gratis i sin helhet, uten innlogging. Du kan også prøve 25 A2-spørsmål gratis.
-- Full tilgang koster 349 kr, et engangsbeløp for 12 måneder, uten abonnement.
+- A2 koster 349 kr og A2 + STS koster 449 kr. Begge er engangsbeløp for 12 måneder, uten abonnement. Har du A2, kan du legge til STS for 149 kr.
 - A1/A3-eksamen tas gratis på nett hos Luftfartstilsynet (flydrone.no).
 - A2-eksamen tas hos Statens vegvesen og koster 970 kr. Den har 30 spørsmål på 60 minutter, og du må ha 23 riktige.
 - Spørsmålene er laget av DroneLappen og er ikke de offisielle eksamensspørsmålene.
